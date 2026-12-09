@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formatador ABNT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Formatador ABNT</h1>
+    <p class="sub">Cole seu texto, clique em formatar e baixe o .docx já com margens, parágrafos e espaçamentos da ABNT.</p>
+
+    <div class="row">
+      <label>Fonte
+        <select id="fonte">
+          <option>Times New Roman</option>
+          <option>Arial</option>
+        </select>
+      </label>
+    </div>
+
+    <label>Texto
+      <textarea id="texto" rows="16" placeholder="Cole o texto aqui..."></textarea>
+    </label>
+
+    <div class="row">
+      <button id="visualizar">Visualizar</button>
+      <button id="formatar" class="sec">Baixar .docx</button>
+    </div>
+    <p id="status"></p>
+
+    <section id="areaPrevia" hidden>
+      <div class="row">
+        <button id="copiar">Copiar texto formatado</button>
+        <span class="dica">Ao colar no Word ou Google Docs, o recuo, a justificação e o espaçamento 1,5 vêm junto. As margens só vão no .docx.</span>
+      </div>
+      <div class="pagina-wrap"><div id="previa" class="pagina"></div></div>
+    </section>
+
+    <details>
+      <summary>O que é aplicado</summary>
+      <ul>
+        <li>Margens: 3 cm (superior e esquerda), 2 cm (inferior e direita), papel A4</li>
+        <li>Fonte 12, entrelinhas 1,5, texto justificado</li>
+        <li>Recuo de 1,25 cm na primeira linha de cada parágrafo</li>
+        <li>Número da página no canto superior direito</li>
+        <li>Espaços duplicados e linhas em branco extras removidos</li>
+      </ul>
+    </details>
+  </main>
+
+  <script src="docx.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
